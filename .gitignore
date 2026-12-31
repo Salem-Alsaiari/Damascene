@@ -66,3 +66,12 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Liberty timing files share the .lib ending with compiled libraries
+!tests/**/*.lib
+
+# Downloaded process kit files
+/pdk/*
+!/pdk/README.md
+!/pdk/*.sh
+!/pdk/*.py
